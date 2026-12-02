@@ -16,10 +16,10 @@ minimal manifest, builds `recoveryimage`, repacks it into the Samsung 9810
 format with `twrp_repack.py` (DTBH in the dt slot + SEANDROIDENFORCE) and
 publishes to the `builds` branch:
 
-- `twrp-3.7.1_12-0-starlte.zip` - flash from any TWRP/OrangeFox; picks the F or N image
+- `twrp-3.7.1_12-0-DR-starlte.zip` - flash from any TWRP/OrangeFox; picks the F or N image
   from the bootloader name and checks it before and after flashing.
-- `twrp-3.7.1_12-0-starlte.img` / `.img.tar` - image / Odin (AP) for the G960F.
-- `twrp-3.7.1_12-0-starltekor.img` / `.img.tar` - image / Odin (AP) for the G960N.
+- `twrp-3.7.1_12-0-DR-starlte.img` / `.img.tar` - image / Odin (AP) for the G960F.
+- `twrp-3.7.1_12-0-DR-starltekor.img` / `.img.tar` - image / Odin (AP) for the G960N.
 
 Local build:
 
